@@ -1,0 +1,207 @@
+
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ 
+/* ===== BODY ===== */
+body {
+    min-height: 100vh;
+    background: #fef6e4;
+    font-family: 'Nunito', sans-serif;
+    overflow-x: hidden;
+}
+ 
+/* ===== PAGE WRAPPER ===== */
+.page-wrapper {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px 20px;
+    position: relative;
+}
+ 
+/* ===== BACKGROUND BLOBS ===== */
+.blob {
+    position: fixed;
+    border-radius: 50%;
+    filter: blur(80px);
+    opacity: 0.45;
+    z-index: 0;
+    pointer-events: none;
+}
+ 
+.blob-1 {
+    width: 420px;
+    height: 420px;
+    background: #ffd166;
+    top: -100px;
+    left: -100px;
+}
+ 
+.blob-2 {
+    width: 350px;
+    height: 350px;
+    background: #ff6b6b;
+    bottom: -80px;
+    right: -80px;
+}
+ 
+.blob-3 {
+    width: 280px;
+    height: 280px;
+    background: #a0e7e5;
+    top: 40%;
+    left: 60%;
+}
+ 
+/* ===== CONTAINER ===== */
+.container {
+    position: relative;
+    z-index: 1;
+    max-width: 620px;
+    width: 100%;
+    text-align: center;
+}
+ 
+/* ===== HEADER ===== */
+.emoji-row {
+    font-size: 2rem;
+    letter-spacing: 10px;
+    margin-bottom: 10px;
+    animation: wiggle 2s ease-in-out infinite;
+}
+ 
+@keyframes wiggle {
+    0%, 100% { transform: rotate(-3deg); }
+    50%       { transform: rotate(3deg); }
+}
+ 
+h1 {
+    font-family: 'Bangers', cursive;
+    font-size: 5rem;
+    color: #ff6b35;
+    letter-spacing: 5px;
+    text-shadow:
+        4px 4px 0 #ffd166,
+        7px 7px 0 rgba(255, 107, 53, 0.2);
+    margin-bottom: 10px;
+    line-height: 1;
+}
+ 
+.tagline {
+    font-size: 1rem;
+    color: #999;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    margin-bottom: 40px;
+}
+ 
+/* ===== JOKE CARD ===== */
+.joke-card {
+    background: #ffffff;
+    border-radius: 28px;
+    border: 3px solid #ff6b35;
+    box-shadow:
+        8px 8px 0px #ffd166,
+        14px 14px 0px rgba(255, 107, 53, 0.15);
+    padding: 0 0 30px 0;
+    overflow: hidden;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+ 
+.joke-card:hover {
+    transform: translateY(-4px);
+    box-shadow:
+        10px 12px 0px #ffd166,
+        18px 18px 0px rgba(255, 107, 53, 0.15);
+}
+ 
+/* ===== CARD TOP BAR ===== */
+.card-top-bar {
+    height: 12px;
+    background: linear-gradient(90deg, #ff6b35, #ffd166, #ff6b6b, #a0e7e5);
+    background-size: 300% 100%;
+    animation: slideGradient 4s linear infinite;
+}
+ 
+@keyframes slideGradient {
+    0%   { background-position: 0% 50%; }
+    100% { background-position: 300% 50%; }
+}
+ 
+/* ===== JOKE ICON ===== */
+.joke-icon {
+    font-size: 3rem;
+    margin: 28px 0 6px 0;
+}
+ 
+/* ===== CARD LABEL ===== */
+.card-label {
+    font-family: 'Bangers', cursive;
+    font-size: 0.95rem;
+    letter-spacing: 4px;
+    color: #ff6b35;
+    margin-bottom: 24px;
+}
+ 
+/* ===== JOKE DISPLAY ===== */
+.joke-display {
+    min-height: 100px;
+    margin: 0 40px 28px 40px;
+    font-size: 1.4rem;
+    font-weight: 800;
+    color: #2d2d2d;
+    line-height: 1.7;
+    background: #fff9f0;
+    border-radius: 16px;
+    border: 2px dashed #ffd166;
+    padding: 24px 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+ 
+/* ===== CARD FOOTER ===== */
+.card-footer {
+    margin-top: 4px;
+}
+ 
+.reload-text {
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: #ccc;
+    letter-spacing: 1px;
+    animation: fadeInOut 2s ease-in-out infinite;
+}
+ 
+@keyframes fadeInOut {
+    0%, 100% { opacity: 0.4; }
+    50%       { opacity: 1; }
+}
+ 
+/* ===== FOOTER ===== */
+.footer-text {
+    margin-top: 28px;
+    font-size: 0.85rem;
+    color: #bbb;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+ 
+/* ===== RESPONSIVE ===== */
+@media (max-width: 480px) {
+    h1 {
+        font-size: 3.5rem;
+    }
+ 
+    .joke-display {
+        margin: 0 20px 24px 20px;
+        font-size: 1.15rem;
+        padding: 20px 18px;
+    }
+}
